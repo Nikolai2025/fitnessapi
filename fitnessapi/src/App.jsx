@@ -1,8 +1,7 @@
 import React from 'react';
 import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
 import FetchMethodPage from './components/FetchMethodPage';
-
-import ExerciseDetail from './components/ExerciseDetail'; // Importér den nye side
+import TanStackMethodPage from './components/TanStackMethodPage';
 import './App.css';
 
 function NavigationLayout() {
