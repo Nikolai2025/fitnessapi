@@ -20,8 +20,7 @@ export default function TanStackMethodPage() {
   return (
     <div>
       <div className="page-header text-tanstack">
-        <h2>Metode 2: TanStack Query (Smart Caching)</h2>
-        <p>Data lagres sikkert i appens cache. Skifter du væk og kommer her tilbage, vil siden indlæse øjeblikkeligt uden loading-skærm!</p>
+        <h2>Metode 2: TanStack Query </h2>
       </div>
 
       {isLoading && <div className="status-message text-tanstack">Henter via TanStack Query...</div>}
