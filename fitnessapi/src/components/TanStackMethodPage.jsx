@@ -12,7 +12,6 @@ const getBicepsExercises = async () => {
 };
 
 export default function TanStackMethodPage() {
-  
   const { data, isLoading, error } = useQuery({
     queryKey: ['bicepsExercises'],
     queryFn: getBicepsExercises
